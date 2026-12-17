@@ -86,7 +86,7 @@
     "descriptionHash": "d0571a52123f36f1",
     "status": "open",
     "firstSeenAt": "2026-08-28T20:41:59.318Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null,
     "matchedRoleTerms": [
@@ -158,7 +158,7 @@
     "descriptionHash": "f02f5121a7789eb0",
     "status": "open",
     "firstSeenAt": "2026-08-28T20:41:59.318Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null,
     "matchedRoleTerms": [
@@ -419,7 +419,7 @@
     "foundVia": "nurse practitioner",
     "status": "open",
     "firstSeenAt": "2026-08-28T22:44:32.973Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null,
     "matchedResumeAffinityTerms": [
@@ -465,7 +465,7 @@
     "foundVia": "nurse practitioner",
     "status": "open",
     "firstSeenAt": "2026-09-23T20:25:05.874Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -543,7 +543,7 @@
     "foundVia": "nurse practitioner",
     "status": "open",
     "firstSeenAt": "2026-09-29T20:49:22.480Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -721,7 +721,7 @@
     "foundVia": "APRN",
     "status": "open",
     "firstSeenAt": "2026-11-11T22:01:50.003Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -759,7 +759,7 @@
     "foundVia": "nurse practitioner",
     "status": "open",
     "firstSeenAt": "2026-11-16T20:31:02.831Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -796,7 +796,7 @@
     "foundVia": "nurse practitioner",
     "status": "open",
     "firstSeenAt": "2026-11-17T22:26:14.735Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -833,7 +833,7 @@
     "foundVia": "nurse practitioner",
     "status": "open",
     "firstSeenAt": "2026-11-21T02:17:09.459Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -868,7 +868,7 @@
     "foundVia": "APP",
     "status": "open",
     "firstSeenAt": "2026-11-25T04:13:28.238Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -904,7 +904,7 @@
     "foundVia": "nurse practitioner",
     "status": "open",
     "firstSeenAt": "2026-12-03T16:36:06.819Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -938,7 +938,7 @@
     "foundVia": "Advanced Practice Provider",
     "status": "open",
     "firstSeenAt": "2026-12-04T09:11:07.370Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   },
@@ -973,7 +973,81 @@
     "foundVia": "Clinical Research Coordinator",
     "status": "open",
     "firstSeenAt": "2026-12-12T11:09:07.203Z",
-    "lastSeenAt": "2026-12-17T16:38:04.231Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
+    "updatedAt": null,
+    "closedAt": null
+  },
+  "PRN17676N": {
+    "reqid": "PRN17676N",
+    "title": "Nurse Practitioner PRN",
+    "organization": "University of Utah Health Academics",
+    "location": "Salt Lake City, UT",
+    "department": "00987 - CON CLINICAL AFFAIRS &FAC PRAC",
+    "payRange": "66.50",
+    "employmentType": "Part Time",
+    "shift": "Day",
+    "workScheduleSummary": null,
+    "openDate": "12/16/2026",
+    "closeDate": "03/24/2027",
+    "applyUrl": "https://rr.jobsyn.org/F987986863064C4F96C9B8B6F20F0ECC",
+    "description": "<p>Details</p>\n\n<p><strong>Open Date</strong> 12/16/2026</p>\n\n<p><strong>Requisition Number</strong> PRN17676N</p>\n\n<p><strong>Job Title</strong> PS Nurse Practitioner</p>\n\n<p><strong>Working Title</strong> Nurse Practitioner PRN</p>\n\n<p><strong>Career Progression Track</strong> UGR</p>\n\n<p><strong>Track Level</strong></p>\n\n<p><strong>FLSA Code</strong> Professional</p>\n\n<p><strong>Patient Sensitive Job Code?</strong> Yes</p>\n\n<p><strong>Type</strong> Non Benefited Staff / Student</p>\n\n<p><strong>Temporary?</strong> No</p>\n\n<p><strong>Standard Hours per Week</strong> May vary.</p>\n\n<p><strong>Full Time or Part Time?</strong> Part Time</p>\n\n<p><strong>Shift</strong> Day</p>\n\n<p><strong>Work Schedule Summary</strong></p>\n\n<p>Typical business hours on weekdays. May fill in various shifts or have some level of semi-predictable recurring schedule.</p>\n\n<p><strong>Is this a work study job?</strong> No</p>\n\n<p><strong>VP Area</strong> U of U Health - Academics</p>\n\n<p><strong>Department</strong> 00987 - CON CLINICAL AFFAIRS &amp;FAC PRAC</p>\n\n<p><strong>Location</strong> Anywhere Utah</p>\n\n<p><strong>City</strong> Other</p>\n\n<p><strong>Type of Recruitment</strong> External Posting</p>\n\n<p><strong>Pay Rate Range</strong> 66.50</p>\n\n<p><strong>Close Date</strong> 03/24/2027</p>\n\n<p><strong>Priority Review Date (Note - Posting may close at any time)</strong></p>\n\n<p><strong>Job Summary</strong></p>\n\n<p>The University of Utah College of Nursing seeks nurse practitioners to provide care at a variety of practice sites, including Juvenile Justice and Youth Services ( JJYS ), RedMed Employee Health, and the Urban Indian Center of Salt Lake. Shifts are available on campus in Salt Lake City and at sites along the Wasatch Front, which may include Ogden and Provo.</p>\n\n<p>This position is within the College of Nursing’s Practice and Community Collaboration. We are a dynamic team of providers who are committed to excellence, innovation, and mentoring future nurse practitioners. We practice in a variety of settings and enjoy a large degree of self-determination. Most clinics are open during the day, M-F. Our JJYS medical clinics are open 5-7 days a week, but providers only work weekdays. Compensated evening and weekend call may become available. We manage our own patient panel, but as part of a supportive team, we often collaborate.</p>\n\n<p>Please apply at: <strong>https://utah.peopleadmin.com/postings/212904</strong></p>\n\n<p><strong>Responsibilities</strong></p>\n\n<p>Essential Functions</p>\n\n<ul>\n<li><p>Perform a comprehensive physical examination to identify the normal and abnormal changes associated with health, injury and /or disease states.</p></li>\n<li><p>Order, perform, and interpret diagnostic procedures and tests, as indicated by the history and physical examination, for acute and common primary care conditions.</p></li>\n<li><p>Develop differential diagnoses on the basis of clinical and laboratory data.</p></li>\n<li><p>Differentiate common primary care problems and other deviations from normal. Recognize emergency situations and initiate emergency care/triage.</p></li>\n<li><p>Provide for general health needs of patients, including health promotion, maintenance, and restoration. Initiate health promotion and disease prevention strategies that consider the individual’s age, developmental status, disability, culture, ethnicity, and sexual orientation.</p></li>\n<li><p>Provide individualized client teaching and counseling in respect to current identified problem, disease states and social/cultural situation.</p></li>\n<li><p>Complies with medical records policies regarding the complete and accurate documentation of patient care. Initiates and maintains required records and legal documents.</p></li>\n<li><p>Participates in quality improvement activities.</p></li>\n<li><p>Functions as preceptor for undergraduate and graduate students.</p></li>\n<li><p>Perform other relevant duties as assigned</p></li>\n</ul>\n\n<p><strong>Minimum Qualifications</strong></p>\n\n<p>Required</p>\n\n<p>Licensure to practice as a Nurse Practitioner in the State of Utah.</p>\n\n<p>Preferred</p>\n\n<p>Certification in ACLS / BLS / NRP / ATLS may be required by your department or by privileging criteria.</p>\n\n<p>Utah State prescriptive privileges.</p>\n\n<p>Licensure is obtained by completing a Master’s degree in Nursing or equivalency (the only equivalency to the Master’s degree is current licensure as a Nurse Practitioner) and a National Certification which requires the successful completion of a nationally accredited examination.</p>\n\n<p>UHPPM 1-56 requires that newly hired non-physician providers apply for credentialing and privileging at the time of hire.</p>\n\n<p>This position is patient-sensitive and must fulfill all associated requirements. We protect our patients, coworkers and community by requiring all patient-sensitive employees to be immunized according to CDC standards and hospital policy. Limited exemptions may be made for documented medical contraindications or religious beliefs that object to vaccinations.</p>\n\n<p>Applicants must demonstrate the potential ability to perform the essential functions of the job as outlined in the position description.</p>\n\n<p>Disclaimer</p>\n\n<p>This job description has been designed to indicate the general nature and level of work performed by employees within this classification. It is not designed to contain or be interpreted as a comprehensive inventory of all duties, responsibilities and qualifications required of employees assigned to the job.</p>\n\n<p><strong>Preferences</strong></p>\n\n<p><strong>Special Instructions Summary</strong></p>\n\n<p><strong>Additional Information</strong></p>\n\n<p>The University is a participating employer with Utah Retirement Systems (“URS”). Eligible new hires with prior URS service, may elect to enroll in URS if they make the election before they become eligible for retirement (usually the first day of work). Contact Human Resources at (801) 581-7447 for information. Individuals who previously retired and are receiving monthly retirement benefits from URS are subject to URS’ post-retirement rules and restrictions. Please contact Utah Retirement Systems at (801) 366-7770 or (800) 695-4877 or University Human Resource Management at (801) 581-7447 if you have questions regarding the post-retirement rules.</p>\n\n<p>This position may require the successful completion of a criminal background check and/or drug screen.</p>\n\n<p>The University of Utah values candidates who have experience working in settings with students and possess a strong commitment to improving access to higher education.</p>\n\n<p>Veterans’ preference is extended to qualified applicants, upon request and consistent with University policy and Utah state law. Upon request, reasonable accommodations in the application process will be provided to individuals with disabilities.</p>\n\n<p>Consistent with state and federal law, the University of Utah does not discriminate based upon race, ethnicity, color, religion, national origin, age, disability, sex, sexual orientation, gender, gender identity, gender expression, pregnancy, pregnancy-related conditions, genetic information, or protected veteran’s status. The University does not discriminate on the basis of sex in the education program or activity that it operates, as required by Title IX and 34 CFR part 106. The requirement not to discriminate in education programs or activities extends to admission and employment. Inquiries about the application of Title IX and its regulations may be referred to the Title IX Coordinator, to the Department of Education, Office for Civil Rights, or both.</p>\n\n<p>To request a reasonable accommodation for a disability or if you or someone you know has experienced discrimination or sexual misconduct including sexual harassment, you may contact the Director/Title IX Coordinator in the Office of Equal Opportunity and Title IX ( OEO ). More information, including the Director/Title IX Coordinator’s office address, electronic mail address, and telephone number can be located at the:University of Utah Non‑Discrimination page.</p>\n\n<p>Online reports may be submitted athttps://oeo.utah.edu</p>\n\n<p>https://publicsafety.utah.edu/safetyreport/This report includes statistics about criminal offenses, hate crimes, arrests and referrals for disciplinary action, and Violence Against Women Act offenses. They also provide information about safety and security-related services offered by the University of Utah. A paper copy can be obtained by request at the Department of Public Safety located at 1658 East 500 South.</p>",
+    "descriptionHash": "380654bc045b2dad",
+    "matchedRoleTerms": [
+      "Nurse Practitioner"
+    ],
+    "matchedPediatricTerms": [
+      "Youth"
+    ],
+    "matchedResumeAffinityTerms": [
+      "primary care"
+    ],
+    "matchedBonusTerms": [
+      "Day shift"
+    ],
+    "matchScore": 54.5,
+    "included": true,
+    "foundVia": "nurse practitioner",
+    "status": "open",
+    "firstSeenAt": "2026-12-17T21:17:20.031Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
+    "updatedAt": null,
+    "closedAt": null
+  },
+  "PRN47043B": {
+    "reqid": "PRN47043B",
+    "title": "Clinical Research Coordinators (Non-R.N.)",
+    "organization": "University of Utah Health Academics",
+    "location": "Salt Lake City, UT",
+    "department": "00861 - Pediatric Neurology",
+    "payRange": "$38,500 - $52,314",
+    "employmentType": "Full Time",
+    "shift": "Day",
+    "workScheduleSummary": null,
+    "openDate": "12/16/2026",
+    "closeDate": "03/16/2027",
+    "applyUrl": "https://rr.jobsyn.org/C8591D084044410383614F567A876E3C",
+    "description": "<p>Details</p>\n\n<p><strong>Open Date</strong> 12/16/2026</p>\n\n<p><strong>Requisition Number</strong> PRN47043B</p>\n\n<p><strong>Job Title</strong> Clinical Research Coordinators (Non-R.N.)</p>\n\n<p><strong>Working Title</strong> Clinical Research Coordinators (Non-R.N.)</p>\n\n<p><strong>Career Progression Track</strong> P00</p>\n\n<p><strong>Track Level</strong> P1 - Entry Level Pro</p>\n\n<p><strong>FLSA Code</strong> Administrative</p>\n\n<p><strong>Patient Sensitive Job Code?</strong> Yes</p>\n\n<p><strong>Standard Hours per Week</strong> 40</p>\n\n<p><strong>Full Time or Part Time?</strong> Full Time</p>\n\n<p><strong>Shift</strong> Day</p>\n\n<p><strong>Work Schedule Summary</strong></p>\n\n<p>Monday – Friday, 8:00 a.m. – 5:00 p.m. Hours may vary based on operational needs.</p>\n\n<p>Opportunities for a hybrid telework schedule may be considered after the initial training period, provided the arrangement is supported by operational needs and individual performance. Telework arrangements are not guaranteed and may be modified or discontinued at any time based on business requirements or performance. Employees approved for hybrid telework must provide their own private workspace, secure internet connection, and demonstrate the ability to work independently.</p>\n\n<p><strong>VP Area</strong> U of U Health - Academics</p>\n\n<p><strong>Department</strong> 00861 - Pediatric Neurology</p>\n\n<p><strong>Location</strong> Campus</p>\n\n<p><strong>City</strong> Salt Lake City, UT</p>\n\n<p><strong>Type of Recruitment</strong> External Posting</p>\n\n<p><strong>Pay Rate Range</strong> $38,500 - $52,314</p>\n\n<p><strong>Close Date</strong> 03/16/2027</p>\n\n<p><strong>Priority Review Date (Note - Posting may close at any time)</strong></p>\n\n<p><strong>Job Summary</strong></p>\n\n<p><strong>Job Summary:</strong></p>\n\n<p>The Division of Pediatric Neurology has an immediate opening for a Clinical Research Coordinator for the Gene Kids Project, in the Department of Pediatrics at the University of Utah Spencer F. Eccles School of Medicine.</p>\n\n<p>Coordinate day-to-day clinical trial activities in adherence to Good Clinical Practices (GCPs), study protocols, and applicable regulations. Implement processes and organize efforts within study team to achieve objectives, coordinating research procedures, ordering whole genome sequencing testing, and follow-up care. Create and maintain tools and documentation to track study metrics, providing updates to management. Conduct pre-study, site qualification, study initiation, monitoring visits, and close-out activities. Maintain source documents and report adverse events. Recruit, screen, enroll, and obtain consent from study participants. Collect and maintain patient and laboratory data. Work directly with study participants and families and serve as project liaison to other departments, outside organizations, and government agencies. Work under the direction of the Primary Investigator (PI).</p>\n\n<p><strong>Department Summary:</strong></p>\n\n<p>The Department of Pediatrics is the second largest department in the University of Utah School of Medicine and one of the largest pediatric departments in the country. We are committed to improving the lives of children through excellence in advocacy, education, research, and clinical care. For more information about the Department of Pediatrics, please visit:<strong>http://medicine.utah.edu/pediatrics/</strong>. Mutual respect and appreciation are highly valued in the department.</p>\n\n<p><strong>Benefits Summary:</strong></p>\n\n<p>The University of Utah offers a comprehensive benefits package including:</p>\n\n<ul>\n<li><p>Excellent<strong>health care coverage</strong>at affordable rates (see the<strong>Summary Comparison</strong>for more information)</p></li>\n\n\n\n\n\n<li><p><strong>Exceptional retirement plans</strong></p></li>\n\n\n\n\n\n<li><p>Generous<strong>paid leave time</strong></p></li>\n\n\n\n\n\n<li><p><strong>11 paid Holidays</strong>per year</p></li>\n\n\n\n\n\n<li><p><strong>50% tuition reduction</strong>for employees, spouses, and dependent children</p></li>\n\n\n\n\n\n<li><p><strong>Flex spending accounts</strong></p></li>\n\n\n\n\n\n<li><p>University provided<strong>basic employee life insurance</strong>coverage equal to a salary of up to $25,000</p></li>\n\n\n\n\n\n<li><p>Variety of elective<strong>insurance coverage</strong>, including life insurance, short and long-term disability, accidental death &amp; dismemberment, accident, critical illness, hospital indemnity, and pet.</p></li>\n\n\n\n\n\n<li><p><strong>Free transit</strong>on most UTA services</p></li>\n\n\n\n\n\n<li><p>Employee discounts on a variety of products and services, including cell phones &amp; plans, entertainment, health and fitness, restaurants, retail, and travel</p></li>\n\n\n\n\n\n<li><p>Professional development opportunities</p></li>\n</ul>\n\n<p>Additional benefits information is available at<strong>https://benefits.utah.edu/.</strong></p>\n\n<p><strong>Employee Health Requirements:</strong></p>\n\n<p>This position is patient-sensitive and must fulfill all associated vaccination requirements, or be approved for an exemption, prior to the first day of work. We protect our patients, coworkers and community by requiring all patient-sensitive employees to be immunized according to CDC standards and hospital policy. Limited exemptions may be made for documented medical contraindications or religious beliefs that object to vaccinations.</p>\n\n<p><strong>Responsibilities</strong></p>\n\n<p><strong>Essential Functions:</strong></p>\n\n<p>Coordinate day-to-day clinical trial activities in adherence to Good Clinical Practices (GCPs), study protocols, and applicable regulations. Implement processes and organize efforts within study team to achieve objectives, coordinating research procedures, study visits, and follow-up care. Create and maintain tools and documentation to track study metrics, providing updates to management. Conduct pre-study, site qualification, study initiation, monitoring visits, and close-out activities. Maintain source documents and report adverse events. Recruit, screen, enroll, and obtain consent from study participants. Collect and maintain patient and laboratory data. Work directly with study participants and families and serve as project liaison to other departments, outside organizations, and government agencies. Work under the direction of the Primary Investigator (PI).</p>\n\n<p><strong>Basic clerical and office duties, including:</strong></p>\n\n<ul>\n<li><p>Assembles necessary documents and supplies.</p></li>\n\n\n\n\n\n<li><p>Effectively uses computer applications as needed in the office setting.</p></li>\n\n\n\n\n\n<li><p>Schedules, coordinates, and monitors appointments and testing.</p></li>\n\n\n\n\n\n<li><p>Maintains medical records and other information.</p></li>\n\n\n\n\n\n<li><p>Maintains inventory of supplies, ordering and restocking as needed to ensure availability for patient care.</p></li>\n\n\n\n\n\n<li><p>Accurately documents patient and family genetic history and vital information into the medical record and into research databases.</p></li>\n\n\n\n\n\n<li><p>Communicates with patients and providers via telephone, fax, e‐mail, and U.S. mail.</p></li>\n\n\n\n\n\n<li><p>Assists in coordinating program meetings and case conferences.</p></li>\n\n\n\n\n\n<li><p>Under the direction of the provider, assigns procedural and diagnostic coding to encounter forms.</p></li>\n\n\n\n\n\n<li><p>Conducts pre‐authorizations, referrals, etc in accordance with third party insurer requirements.</p></li>\n\n\n\n\n\n<li><p>Facilitates timely billing by completing the necessary documentation.</p></li>\n</ul>\n\n<p><strong>Research Functions:</strong></p>\n\n<ul>\n<li><p>Assesses protocol for clarity and subject safety, reviews inclusion/exclusion criteria; clarifies concerns and questions with Principal Investigator and sponsor.</p></li>\n\n\n\n\n\n<li><p>Reports and tracks adverse events (AE). Reports serious AEs to IRB and sponsor.</p></li>\n\n\n\n\n\n<li><p>Documents all protocol deviations, reconciles test article accountability at study close out and prepares summary report for sponsor.</p></li>\n\n\n\n\n\n<li><p>Completes, audits, corrects CRFs, relays CRFs to sponsor.</p></li>\n\n\n\n\n\n<li><p>Maintains documents as required by FDA guidelines.</p></li>\n\n\n\n\n\n<li><p>May maintain contact with IRB and prepare and submit IRB documents.</p></li>\n\n\n\n\n\n<li><p>Screen participants by assessing eligibility for research protocols and potential for commitment to project.</p></li>\n\n\n\n\n\n<li><p>Collects and tracks research consent from study participants</p></li>\n\n\n\n\n\n<li><p>Disseminates information about the project and implements recruitment enhancement strategies.</p></li>\n\n\n\n\n\n<li><p>Monitors participant progression throughout study and conduct evaluation at end of study.</p></li>\n\n\n\n\n\n<li><p>Coordinates clinical patient information according to research protocols and assist the researchers with gathering pertinent clinical information.</p></li>\n\n\n\n\n\n<li><p>Follows techniques of clinical research coordination and practices, FDA Good Clinical Practices ( GCP ), and clinical research standard operating procedures to ensure compliance with Intermountain policy and procedure, research sponsors and Federal rules and regulations.</p></li>\n\n\n\n\n\n<li><p>May assist with recruiting participants through community and recruitment events in study capture area, including Colorado, Idaho, Montana, Nevada, and Wyoming.</p></li>\n</ul>\n\n<p><strong>Clinical Functions within acceptable standards of care including:</strong></p>\n\n<ul>\n<li><p>Processes patient referrals from medical care providers and self‐referrals from patients to genetic counseling; coordinates referral of genetic counseling patients to other specialties and providers.</p></li>\n\n\n\n\n\n<li><p>Prioritizes (triages) patient scheduling to identify emergent needs through phone, electronic and walk‐in communication, in accordance with established guidelines and protocols.</p></li>\n\n\n\n\n\n<li><p>Schedules appointment times and sends introductory packet to each scheduled patient.</p></li>\n\n\n\n\n\n<li><p>Prepares patient record to include obtaining patient and family genetic and medical history and generates a pedigree for the genetic counselor.</p></li>\n\n\n\n\n\n<li><p>Provides patient education as directed (content reflects specific genetic assistant training, guidelines, care process models, protocols) and documents the education.</p></li>\n\n\n\n\n\n<li><p>Assists genetic counselor during the genetic counseling session with paperwork, preauthorization’s, pedigrees, etc.</p></li>\n\n\n\n\n\n<li><p>Assists with consenting patients to research, in accordance with established guidelines and protocols.</p></li>\n\n\n\n\n\n<li><p>Preauthorizes patients for genetic testing, including in‐depth knowledge of genetic testing criteria as it pertains to various insurance companies, HMOs, PPOs, and Medicare/Medicaid.</p></li>\n\n\n\n\n\n<li><p>Works with laboratories and insurance companies to facilitate completion of genetic testing for patients.</p></li>\n\n\n\n\n\n<li><p>Coordinates incorporation of patient information into electronic medical record, including intake forms, physician and patient letters, and test results.</p></li>\n\n\n\n\n\n<li><p>Following provider instructions, demonstrates accurate, timely and efficient follow through, tracks and reports testing results to genetic counselors.</p></li>\n\n\n\n\n\n<li><p>Tracks patient information, genetic test results, medical records, and family history, and input information into tracking database.</p></li>\n\n\n\n\n\n<li><p>Actively participates in quality improvement initiatives (i.e. CQI , TQM , Lean, 100% participation, etc.).</p></li>\n\n\n\n\n\n<li><p>Other duties as assigned (i.e. data entry, expense tracking, patient chart reviews, etc…).</p></li>\n</ul>\n\n<p><strong>Clinical Research Coordinator (Non-R.N.), I</strong></p>\n\n<p>Requires basic skill set and proficiency. Conduct work assignments as directed. Closely supervised with little latitude for independent judgment.</p>\n\n<p>Requires a bachelor’s (or equivalency) with up to 2 years of directly related work experience or a master’s (or equivalency) degree.</p>\n\n<p>This is an Entry-Level position in the General Professional track.</p>\n\n<p><strong>Disclaimer:</strong></p>\n\n<p>This job description has been designed to indicate the general nature and level of work performed by employees within this classification. It is not designed to contain or be interpreted as a comprehensive inventory of all duties, responsibilities and qualifications required of employees assigned to the job.</p>\n\n<p><strong>Minimum Qualifications</strong></p>\n\n<p><strong>EQUIVALENCY STATEMENT :</strong> 1 year of higher education can be substituted for 1 year of directly related work experience (Example: bachelor’s degree = 4 years of directly related work experience).</p>\n\n<p><strong>Department may hire employee at one of the following job levels:</strong></p>\n\n<p><strong>Clinical Research Coordinator (Non-R.N.), I:</strong> Requires a bachelor’s (or equivalency) with up to 2 years of directly related work experience or a master’s (or equivalency) degree.</p>\n\n<p><strong>Preferences</strong></p>\n\n<p><strong>Preferences:</strong></p>\n\n<ul>\n<li><p>CITI Certification in Good Clinical Practices and Protection of Human Research Subjects is preferred, or must be obtained within the first 3 months.</p></li>\n\n\n\n\n\n<li><p>Strong organizational and leadership skills</p></li>\n\n\n\n\n\n<li><p>Demonstrated human relation and effective communication skills.</p></li>\n</ul>\n\n<p><em>The Department will screen applicants according to the identified preferences.</em></p>\n\n<p><strong>Type</strong> Benefited Staff</p>\n\n<p><strong>Special Instructions Summary</strong></p>\n\n<p><strong>Additional Information</strong></p>\n\n<p>The University is a participating employer with Utah Retirement Systems (“URS”). Eligible new hires with prior URS service, may elect to enroll in URS if they make the election before they become eligible for retirement (usually the first day of work). Contact Human Resources at (801) 581-7447 for information. Individuals who previously retired and are receiving monthly retirement benefits from URS are subject to URS’ post-retirement rules and restrictions. Please contact Utah Retirement Systems at (801) 366-7770 or (800) 695-4877 or University Human Resource Management at (801) 581-7447 if you have questions regarding the post-retirement rules.</p>\n\n<p>This position may require the successful completion of a criminal background check and/or drug screen.</p>\n\n<p>The University of Utah values candidates who have experience working in settings with students and possess a strong commitment to improving access to higher education.</p>\n\n<p>Veterans’ preference is extended to qualified applicants, upon request and consistent with University policy and Utah state law. Upon request, reasonable accommodations in the application process will be provided to individuals with disabilities.</p>\n\n<p>Consistent with state and federal law, the University of Utah does not discriminate based upon race, ethnicity, color, religion, national origin, age, disability, sex, sexual orientation, gender, gender identity, gender expression, pregnancy, pregnancy-related conditions, genetic information, or protected veteran’s status. The University does not discriminate on the basis of sex in the education program or activity that it operates, as required by Title IX and 34 CFR part 106. The requirement not to discriminate in education programs or activities extends to admission and employment. Inquiries about the application of Title IX and its regulations may be referred to the Title IX Coordinator, to the Department of Education, Office for Civil Rights, or both.</p>\n\n<p>To request a reasonable accommodation for a disability or if you or someone you know has experienced discrimination or sexual misconduct including sexual harassment, you may contact the Director/Title IX Coordinator in the Office of Equal Opportunity and Title IX ( OEO ). More information, including the Director/Title IX Coordinator’s office address, electronic mail address, and telephone number can be located at the:<strong>University of Utah Non‑Discrimination page</strong>.</p>\n\n<p>Online reports may be submitted at<strong>https://oeo.utah.edu</strong></p>\n\n<p>**https://publicsafety.utah.edu/safetyreport/**This report includes statistics about criminal offenses, hate crimes, arrests and referrals for disciplinary action, and Violence Against Women Act offenses. They also provide information about safety and security-related services offered by the University of Utah. A paper copy can be obtained by request at the Department of Public Safety located at 1658 East 500 South.</p>\n\n<p>As per<strong>University of Utah policy 5-108: Transfer of Benefits Eligible Staff Members</strong>, a new hire to the University of Utah who is still serving a 12 month probationary period will not be hired into another University of Utah job (a transfer) until the successful completion of the probationary period.</p>",
+    "descriptionHash": "de38bbbd307e75cd",
+    "matchedRoleTerms": [
+      "Clinical Research Coordinator"
+    ],
+    "matchedPediatricTerms": [
+      "Pediatric",
+      "children"
+    ],
+    "matchedResumeAffinityTerms": [
+      "procedural"
+    ],
+    "matchedBonusTerms": [
+      "Day shift",
+      "Procedural / assists with procedures"
+    ],
+    "matchScore": 18.5,
+    "included": true,
+    "foundVia": "Care Coordinator",
+    "status": "open",
+    "firstSeenAt": "2026-12-17T21:17:20.031Z",
+    "lastSeenAt": "2026-12-17T21:17:20.031Z",
     "updatedAt": null,
     "closedAt": null
   }
